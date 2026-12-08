@@ -1,8 +1,7 @@
 # Super Alarm App
 
 An alarm clock for heavy sleepers, with a calm start to the day built in.
-Final project for CIS 1051 (Intro to Problem Solving and Programming in Python), Temple University, Fall 2026.
-By Tri Nguyen (TriTwig), 2026.
+Final project 
 
 ## Video walkthrough
 
